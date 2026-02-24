@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadFast AI — Soluciones de IA 100% Personalizadas para Tu Negocio</title>
+<meta name="description" content="No vendemos software genérico. Analizamos tu operación y construimos el flujo de IA exacto para resolver tu cuello de botella. Agenda una sesión gratuita.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.leadfastsystem.com/es">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.leadfastsystem.com/es">
+<meta property="og:title" content="LeadFast AI — El Motor de Soluciones IA para Tu Negocio">
+<meta property="og:description" content="Cuéntanos tu problema operativo. Nosotros construimos el flujo de IA exacto para resolverlo. 100% personalizado, 48h de setup.">
+<meta property="og:site_name" content="LeadFast AI">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23050505'/%3E%3Crect x='17' y='19' width='30' height='25' rx='7' fill='%230a0a0a'/%3E%3Ccircle cx='25' cy='30' r='4.5' fill='%2300ff88'/%3E%3Ccircle cx='39' cy='30' r='4.5' fill='%2300ff88'/%3E%3Cpath d='M22 40 Q32 45 42 40' stroke='%2300ff88' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cline x1='32' y1='19' x2='32' y2='12' stroke='%2300ff88' stroke-width='2'/%3E%3Ccircle cx='32' cy='11' r='3' fill='%2300ff88'/%3E%3C/svg%3E">
+
+<!-- GTM -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P472LLBJ');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-38122REPM1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-38122REPM1');</script>
+
+<!-- Fonts: Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* =============================================
+   LEADFAST AI — OBSIDIAN DIGITAL
+   Design: Deep Tech, Glassmorphism, Futuristic
+   Palette: #050505 (black) + #00ff88 (emerald)
+   ============================================= */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --black:#050505;
+  --black-elevated:#0a0a0a;
+  --black-card:#0d0d0d;
+  --black-hover:#111111;
+  --emerald:#00ff88;
+  --emerald-dim:rgba(0,255,136,.6);
+  --emerald-glow:rgba(0,255,136,.15);
+  --emerald-subtle:rgba(0,255,136,.08);
+  --white:#ffffff;
+  --text-primary:rgba(255,255,255,.95);
+  --text-secondary:rgba(255,255,255,.6);
+  --text-muted:rgba(255,255,255,.35);
+  --border:rgba(255,255,255,.08);
+  --border-hover:rgba(255,255,255,.15);
+  --glass:rgba(255,255,255,.03);
+  --glass-border:rgba(255,255,255,.06);
+  --radius:16px;
+  --radius-sm:10px;
+  --radius-lg:24px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--text-primary);font-family:'Inter',system-ui,-apple-system,sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;transition:all .4s cubic-bezier(.4,0,.2,1)}
+nav.scrolled{background:rgba(5,5,5,.85);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-i{max-width:1200px;margin:0 auto;padding:0 32px;height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-svg{width:32px;height:32px;flex-shrink:0}
+.logo-t{font-weight:700;font-size:18px;color:var(--white);letter-spacing:-.02em}
+.logo-t em{font-style:normal;color:var(--emerald)}
+.nav-r{display:flex;align-items:center;gap:20px}
+.nav-link{color:var(--text-secondary);font-size:13px;font-weight:500;text-decoration:none;transition:color .2s;padding:8px 12px;border-radius:var(--radius-sm)}
+.nav-link:hover{color:var(--white)}
+.nav-btn{background:var(--emerald);color:var(--black);font-weight:600;font-size:13px;padding:10px 20px;border-radius:100px;text-decoration:none;transition:all .3s cubic-bezier(.4,0,.2,1);box-shadow:0 0 20px rgba(0,255,136,.2)}
+.nav-btn:hover{box-shadow:0 0 30px rgba(0,255,136,.4);transform:translateY(-1px)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px}
+.ham span{display:block;width:20px;height:1.5px;background:var(--text-secondary);border-radius:2px;transition:.3s}
+.ham.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mob-menu{display:none;position:fixed;top:72px;left:0;right:0;background:rgba(5,5,5,.98);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);z-index:199;padding:16px 24px 24px;flex-direction:column;gap:0}
+.mob-menu.open{display:flex}
+.mob-menu a{color:var(--text-secondary);font-size:15px;font-weight:500;padding:14px 0;border-bottom:1px solid var(--border);text-decoration:none;display:block;transition:color .2s}
+.mob-menu a:hover{color:var(--white)}
+.mob-menu a:last-child{border:none;margin-top:16px;background:var(--emerald);color:var(--black);text-align:center;border-radius:var(--radius);padding:14px;font-weight:600}
+@media(max-width:840px){.ham{display:flex}.nav-r .nav-link,.nav-r .nav-btn,.nav-r .nav-portal{display:none}.nav-i{padding:0 20px}}
+
+/* Portal button */
+.nav-portal{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text-secondary);
+  font-weight:500;
+  font-size:13px;
+  padding:9px 18px;
+  border-radius:100px;
+  text-decoration:none;
+  transition:all .2s;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.nav-portal:hover{
+  border-color:var(--emerald);
+  color:var(--emerald);
+}
+
+/* Floating Portal Widget */
+.portal-widget{
+  position:fixed;
+  bottom:28px;
+  right:28px;
+  z-index:199;
+  animation:floatIn .6s cubic-bezier(.4,0,.2,1);
+}
+.portal-widget a{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:var(--emerald);
+  color:var(--black);
+  padding:14px 22px;
+  border-radius:100px;
+  font-weight:600;
+  font-size:13px;
+  text-decoration:none;
+  box-shadow:0 0 30px rgba(0,255,136,.3);
+  transition:all .3s cubic-bezier(.4,0,.2,1);
+}
+.portal-widget a:hover{
+  transform:translateY(-3px);
+  box-shadow:0 0 50px rgba(0,255,136,.5);
+}
+@keyframes floatIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+@media(max-width:840px){
+  .portal-widget{bottom:20px;right:20px}
+  .portal-widget a{padding:12px 18px;font-size:12px}
+}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:var(--black);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:120px 24px 80px;position:relative;overflow:hidden;text-align:center}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(0,255,136,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,255,136,.03) 1px,transparent 1px);background-size:80px 80px;pointer-events:none;mask-image:radial-gradient(ellipse 80% 60% at 50% 40%,black 20%,transparent 100%)}
+.hero-glow{position:absolute;top:-200px;left:50%;transform:translateX(-50%);width:1000px;height:800px;background:radial-gradient(ellipse,rgba(0,255,136,.08),transparent 60%);pointer-events:none}
+.hero-glow-2{position:absolute;bottom:-300px;left:50%;transform:translateX(-50%);width:800px;height:600px;background:radial-gradient(ellipse,rgba(0,255,136,.04),transparent 60%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:800px;width:100%}
+
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--emerald-subtle);border:1px solid rgba(0,255,136,.2);border-radius:100px;padding:8px 18px;font-size:11px;font-weight:600;color:var(--emerald);letter-spacing:.08em;text-transform:uppercase;margin-bottom:32px;opacity:0;animation:fadeUp .6s .1s both}
+.bdot{width:6px;height:6px;background:var(--emerald);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(0,255,136,.4)}50%{opacity:.7;box-shadow:0 0 0 8px rgba(0,255,136,0)}}
+
+.hero h1{font-size:clamp(42px,7vw,80px);font-weight:800;line-height:1.02;letter-spacing:-.045em;color:var(--white);margin-bottom:24px;opacity:0;animation:fadeUp .6s .2s both}
+.hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--emerald) 0%,#00cc6a 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+
+.hero-sub{font-size:clamp(15px,1.6vw,17px);color:var(--text-secondary);max-width:520px;margin:0 auto 56px;line-height:1.7;font-weight:400;opacity:0;animation:fadeUp .6s .3s both}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── DIAGNOSTIC ENGINE — TERMINAL STYLE ── */
+.engine{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  padding:0;
+  max-width:680px;
+  margin:0 auto;
+  text-align:left;
+  opacity:0;
+  animation:fadeUp .6s .45s both;
+  box-shadow:0 40px 100px rgba(0,0,0,.6),0 0 60px rgba(0,255,136,.05);
+  overflow:hidden;
+}
+.engine-header{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:16px 24px;
+  background:rgba(0,0,0,.3);
+  border-bottom:1px solid var(--border);
+}
+.eng-dots{display:flex;gap:8px}
+.eng-dot{width:12px;height:12px;border-radius:50%;background:var(--border)}
+.eng-dot.r{background:#ff5f57}
+.eng-dot.y{background:#febc2e}
+.eng-dot.g{background:var(--emerald)}
+.eng-title{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-muted);letter-spacing:.02em;margin-left:auto}
+
+.engine-body{padding:32px}
+
+/* Step indicators */
+.step-bar{display:flex;gap:8px;margin-bottom:32px}
+.step-pip{height:2px;flex:1;border-radius:100px;background:var(--border);transition:all .4s cubic-bezier(.4,0,.2,1)}
+.step-pip.done{background:var(--emerald);box-shadow:0 0 10px rgba(0,255,136,.4)}
+.step-pip.active{background:var(--emerald-dim)}
+
+/* Step content */
+.step-panel{display:none}
+.step-panel.active{display:block}
+
+.step-label{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--emerald);margin-bottom:12px}
+.step-q{font-size:22px;font-weight:700;color:var(--white);margin-bottom:20px;letter-spacing:-.02em;line-height:1.3}
+
+/* Text input */
+.eng-input{
+  width:100%;
+  background:rgba(0,0,0,.4);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  padding:14px 18px;
+  font-size:14px;
+  color:var(--white);
+  font-family:'Inter',sans-serif;
+  outline:none;
+  transition:all .2s;
+}
+.eng-input::placeholder{color:var(--text-muted)}
+.eng-input:focus{border-color:var(--emerald);box-shadow:0 0 0 3px rgba(0,255,136,.1)}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{
+  background:rgba(0,0,0,.3);
+  border:1px solid var(--border);
+  border-radius:100px;
+  padding:10px 16px;
+  font-size:13px;
+  color:var(--text-secondary);
+  cursor:pointer;
+  transition:all .2s;
+  font-weight:500;
+  white-space:nowrap;
+}
+.chip:hover{border-color:var(--border-hover);color:var(--white);background:rgba(255,255,255,.03)}
+.chip.sel{background:var(--emerald-subtle);border-color:var(--emerald);color:var(--emerald)}
+
+/* Free-text problem textarea */
+.eng-textarea{
+  width:100%;
+  background:rgba(0,0,0,.4);
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  padding:14px 18px;
+  font-size:14px;
+  color:var(--white);
+  font-family:'Inter',sans-serif;
+  outline:none;
+  transition:all .2s;
+  resize:vertical;
+  min-height:120px;
+  line-height:1.6;
+}
+.eng-textarea::placeholder{color:var(--text-muted)}
+.eng-textarea:focus{border-color:var(--emerald);box-shadow:0 0 0 3px rgba(0,255,136,.1)}
+.step-hint{font-size:13px;color:var(--text-muted);margin-bottom:16px;font-weight:400;line-height:1.6}
+.chip-label{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--text-muted);font-weight:500;letter-spacing:.08em;text-transform:uppercase;align-self:center;white-space:nowrap}
+.chip.sug{font-size:12px;padding:8px 14px}
+/* Contact fields */
+.contact-fields{display:flex;flex-direction:column;gap:12px;margin-bottom:4px}
+/* Character counter */
+.char-count{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--text-muted);text-align:right;margin-top:8px}
+
+/* CTA row */
+.eng-cta-row{display:flex;align-items:center;justify-content:space-between;margin-top:28px;gap:12px}
+.eng-back{background:none;border:none;color:var(--text-muted);font-size:13px;cursor:pointer;padding:0;font-family:'Inter',sans-serif;transition:color .2s;display:flex;align-items:center;gap:6px;font-weight:500}
+.eng-back:hover{color:var(--white)}
+.eng-next{
+  background:var(--emerald);
+  color:var(--black);
+  font-weight:600;
+  font-size:14px;
+  padding:14px 28px;
+  border-radius:100px;
+  border:none;
+  cursor:pointer;
+  transition:all .3s cubic-bezier(.4,0,.2,1);
+  flex-shrink:0;
+  box-shadow:0 0 20px rgba(0,255,136,.2);
+}
+.eng-next:hover{box-shadow:0 0 30px rgba(0,255,136,.4);transform:translateY(-1px)}
+.eng-next:disabled{opacity:.3;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* Processing state */
+.proc-wrap{text-align:center;padding:32px 0}
+.proc-ring{width:56px;height:56px;border-radius:50%;border:2px solid var(--border);border-top-color:var(--emerald);animation:spin 1s linear infinite;margin:0 auto 24px;box-shadow:0 0 20px rgba(0,255,136,.2)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.proc-lines{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.proc-line{height:8px;border-radius:100px;background:rgba(255,255,255,.05);overflow:hidden;position:relative}
+.proc-line::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(0,255,136,.3),transparent);animation:shimmer 1.4s infinite}
+.proc-line:nth-child(1){width:70%}
+.proc-line:nth-child(2){width:55%}
+.proc-line:nth-child(3){width:80%}
+@keyframes shimmer{from{transform:translateX(-100%)}to{transform:translateX(200%)}}
+.proc-msg{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--text-muted);margin-top:8px;min-height:20px}
+
+/* Confirmation screen */
+.confirm-wrap{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;text-align:center;padding:8px 0 4px}
+.confirm-wrap.show{opacity:1;transform:translateY(0)}
+.confirm-icon{font-size:48px;margin-bottom:20px;display:block}
+.confirm-badge{display:inline-flex;align-items:center;gap:8px;background:var(--emerald-subtle);border:1px solid rgba(0,255,136,.3);border-radius:100px;padding:8px 16px;font-size:11px;font-weight:600;color:var(--emerald);letter-spacing:.06em;text-transform:uppercase;margin-bottom:20px}
+.confirm-title{font-size:26px;font-weight:800;color:var(--white);margin-bottom:14px;letter-spacing:-.03em;line-height:1.2}
+.confirm-sub{font-size:14px;color:var(--text-secondary);line-height:1.7;font-weight:400;max-width:360px;margin:0 auto 28px}
+.confirm-timeline{background:var(--emerald-subtle);border:1px solid rgba(0,255,136,.15);border-radius:var(--radius);padding:20px;margin-bottom:24px;text-align:left}
+.confirm-tl-row{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.confirm-tl-row:last-child{margin-bottom:0}
+.tl-dot{width:8px;height:8px;border-radius:50%;background:var(--emerald);flex-shrink:0;box-shadow:0 0 8px rgba(0,255,136,.5)}
+.tl-text{font-size:13px;color:var(--text-secondary);font-weight:400}
+.tl-text strong{color:var(--white);font-weight:600}
+.confirm-restart{background:none;border:none;color:var(--text-muted);font-size:12px;cursor:pointer;font-family:'Inter',sans-serif;transition:color .2s;display:block;width:100%;text-align:center;margin-top:8px;font-weight:500}
+.confirm-restart:hover{color:var(--emerald)}
+
+/* ── STATS ── */
+.stats{background:var(--black);padding:80px 24px;border-top:1px solid var(--border)}
+.stats-inner{max-width:1100px;margin:0 auto;display:flex;gap:0;flex-wrap:wrap;justify-content:center}
+.stat{flex:1;min-width:180px;text-align:center;padding:32px;border-right:1px solid var(--border)}
+.stat:last-child{border-right:none}
+.stat-n{font-size:48px;font-weight:800;color:var(--white);letter-spacing:-.04em;display:block}
+.stat-n span{color:var(--emerald)}
+.stat-l{font-size:12px;color:var(--text-muted);text-transform:uppercase;letter-spacing:.08em;margin-top:8px;font-weight:500}
+@media(max-width:700px){.stat{min-width:50%;border-right:none;border-bottom:1px solid var(--border)}.stat:nth-child(odd){border-right:1px solid var(--border)}.stat:nth-last-child(-n+2){border-bottom:none}}
+
+/* ── HOW IT WORKS ── */
+.section{padding:120px 24px;background:var(--black-elevated)}
+.wrap{max-width:1100px;margin:0 auto}
+.sec-tag{display:inline-flex;align-items:center;gap:8px;background:var(--emerald-subtle);border:1px solid rgba(0,255,136,.15);border-radius:100px;padding:8px 16px;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--emerald);margin-bottom:20px}
+.sec-h{font-size:clamp(32px,4.5vw,52px);font-weight:800;letter-spacing:-.04em;color:var(--white);margin-bottom:18px;line-height:1.08}
+.sec-p{font-size:16px;color:var(--text-secondary);line-height:1.7;font-weight:400;max-width:480px;margin-bottom:64px}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:720px){.steps-grid{grid-template-columns:1fr}}
+.step-card{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  padding:32px 28px;
+  position:relative;
+  transition:all .3s cubic-bezier(.4,0,.2,1);
+}
+.step-card:hover{border-color:var(--border-hover);transform:translateY(-4px)}
+.step-num{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;color:var(--emerald);letter-spacing:.1em;text-transform:uppercase;margin-bottom:20px}
+.step-ico{width:52px;height:52px;border-radius:var(--radius);background:var(--emerald-subtle);border:1px solid rgba(0,255,136,.15);display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:20px}
+.step-h{font-size:18px;font-weight:700;color:var(--white);margin-bottom:10px;letter-spacing:-.02em}
+.step-t{font-size:14px;color:var(--text-secondary);line-height:1.65;font-weight:400}
+.connector{display:none}
+
+/* ── CASES ── */
+.cases{padding:0 24px 120px;background:var(--black-elevated)}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:0}
+.case-card{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  padding:28px;
+  text-decoration:none;
+  transition:all .3s cubic-bezier(.4,0,.2,1);
+  display:flex;
+  flex-direction:column;
+}
+.case-card:hover{border-color:var(--emerald);transform:translateY(-4px);box-shadow:0 20px 60px rgba(0,0,0,.4),0 0 30px rgba(0,255,136,.08)}
+.case-icon{font-size:32px;margin-bottom:18px}
+.case-cat{font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--emerald);margin-bottom:10px}
+.case-h{font-size:17px;font-weight:700;color:var(--white);margin-bottom:10px;letter-spacing:-.02em;line-height:1.3}
+.case-t{font-size:13px;color:var(--text-secondary);line-height:1.65;font-weight:400;margin-bottom:20px;flex:1}
+.case-link{font-size:12px;font-weight:600;color:var(--emerald);text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center;gap:6px}
+.case-link::after{content:'→';transition:transform .2s}
+.case-card:hover .case-link::after{transform:translateX(4px)}
+
+/* ── FINAL CTA ── */
+.cta-section{padding:0 24px 120px;background:var(--black-elevated)}
+.cta-block{
+  background:var(--glass);
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+  border:1px solid var(--glass-border);
+  border-radius:var(--radius-lg);
+  padding:80px 60px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  max-width:900px;
+  margin:0 auto;
+}
+.cta-block::before{content:'';position:absolute;top:-150px;left:50%;transform:translateX(-50%);width:600px;height:400px;background:radial-gradient(ellipse,rgba(0,255,136,.08),transparent 60%);pointer-events:none}
+.cta-block h2{font-size:clamp(34px,5vw,56px);font-weight:800;color:var(--white);letter-spacing:-.04em;margin-bottom:20px;line-height:1.05;position:relative}
+.cta-block h2 em{font-style:normal;color:var(--emerald)}
+.cta-block p{font-size:16px;color:var(--text-secondary);font-weight:400;max-width:440px;margin:0 auto 40px;line-height:1.7;position:relative}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-emerald{background:var(--emerald);color:var(--black);font-weight:600;font-size:14px;padding:16px 32px;border-radius:100px;text-decoration:none;transition:all .3s cubic-bezier(.4,0,.2,1);display:inline-block;box-shadow:0 0 20px rgba(0,255,136,.2)}
+.btn-emerald:hover{box-shadow:0 0 40px rgba(0,255,136,.4);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--text-secondary);border:1px solid var(--border);font-weight:500;font-size:14px;padding:15px 32px;border-radius:100px;text-decoration:none;transition:all .2s;display:inline-block}
+.btn-ghost:hover{border-color:var(--border-hover);color:var(--white)}
+@media(max-width:600px){.cta-block{padding:56px 28px}.cta-btns{flex-direction:column}.btn-emerald,.btn-ghost{text-align:center}}
+
+/* ── FOOTER ── */
+footer{background:var(--black);border-top:1px solid var(--border);padding:60px 24px}
+.foot-i{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between}
+.foot-brand .logo-t{font-size:17px}
+.foot-brand p{font-size:13px;color:var(--text-muted);margin-top:12px;line-height:1.6;max-width:240px;font-weight:400}
+.foot-col h5{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--text-secondary);margin-bottom:18px}
+.foot-col a{display:block;font-size:13px;color:var(--text-muted);text-decoration:none;margin-bottom:12px;transition:color .2s;font-weight:400}
+.foot-col a:hover{color:var(--emerald)}
+.foot-bottom{max-width:1100px;margin:48px auto 0;padding-top:28px;border-top:1px solid var(--border);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.foot-bottom span{font-size:12px;color:var(--text-muted)}
+
+/* ── COOKIE BANNER ── */
+.cookie-banner{position:fixed;bottom:0;left:0;right:0;z-index:9999;background:rgba(10,10,10,.98);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-top:1px solid var(--border);padding:20px 24px;transform:translateY(100%);transition:transform .4s cubic-bezier(.4,0,.2,1)}
+.cookie-banner.show{transform:translateY(0)}
+.cookie-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.cookie-text{flex:1;min-width:280px}
+.cookie-text p{font-size:13px;color:var(--text-secondary);line-height:1.6;margin:0}
+.cookie-text a{color:var(--emerald);text-decoration:none}
+.cookie-text a:hover{text-decoration:underline}
+.cookie-btns{display:flex;gap:12px;flex-shrink:0}
+.cookie-btn{padding:10px 20px;border-radius:100px;font-size:13px;font-weight:600;cursor:pointer;transition:all .2s;border:none;font-family:Inter,sans-serif}
+.cookie-btn.accept{background:var(--emerald);color:var(--black)}
+.cookie-btn.accept:hover{box-shadow:0 0 20px rgba(0,255,136,.3)}
+.cookie-btn.reject{background:transparent;border:1px solid var(--border);color:var(--text-secondary)}
+.cookie-btn.reject:hover{border-color:var(--border-hover);color:var(--white)}
+@media(max-width:600px){.cookie-inner{flex-direction:column;text-align:center}.cookie-btns{width:100%;justify-content:center}}
+.foot-legal{display:flex;align-items:center;gap:16px}
+.foot-legal a{font-size:12px;color:var(--text-muted);text-decoration:none;transition:color .2s}
+.foot-legal a:hover{color:var(--emerald)}
+/* ── UTILITIES ── */
+.txt-center{text-align:center}
+</style>
+</head>
+<body>
+<div class="cookie-banner" id="cookie-banner"><div class="cookie-inner"><div class="cookie-text"><p>Usamos cookies para mejorar tu experiencia y analizar el tráfico. Al continuar, aceptas nuestro uso de cookies. <a href="https://portal.leadfastsystem.com/privacy" target="_blank">Política de Privacidad</a></p></div><div class="cookie-btns"><button class="cookie-btn reject" onclick="rejectCookies()">Solo esenciales</button><button class="cookie-btn accept" onclick="acceptCookies()">Aceptar todas</button></div></div></div>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P472LLBJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- ── NAVIGATION ── -->
+<nav id="nav">
+  <div class="nav-i">
+    <a href="/" class="logo">
+      <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="32" fill="#050505"/>
+        <rect x="17" y="19" width="30" height="25" rx="7" fill="#0a0a0a" stroke="#00ff88" stroke-width="1"/>
+        <circle cx="25" cy="30" r="4" fill="#00ff88"/>
+        <circle cx="39" cy="30" r="4" fill="#00ff88"/>
+        <path d="M22 40 Q32 45 42 40" stroke="#00ff88" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <line x1="32" y1="19" x2="32" y2="12" stroke="#00ff88" stroke-width="2"/>
+        <circle cx="32" cy="11" r="3" fill="#00ff88"/>
+      </svg>
+      <span class="logo-t">Lead<em>Fast</em></span>
+    </a>
+    <div class="nav-r">
+      <a href="#como-funciona" class="nav-link">Proceso</a>
+      <a href="#casos" class="nav-link">Casos</a>
+      <a href="https://portal.leadfastsystem.com" target="_blank" class="nav-portal">Portal</a>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="nav-btn">Sesión Gratuita</a>
+    </div>
+    <button class="ham" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mob">
+  <a href="#como-funciona">Proceso</a>
+  <a href="#casos">Casos de Éxito</a>
+  <a href="https://portal.leadfastsystem.com" target="_blank">Portal Cliente</a>
+  <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank">Sesión Gratuita</a>
+</div>
+
+<!-- Floating Portal Widget -->
+<div class="portal-widget">
+  <a href="https://portal.leadfastsystem.com" target="_blank">
+    <span>→</span>
+    <span>Acceder al Portal</span>
+  </a>
+</div>
+
+<!-- ── HERO + DIAGNOSTIC ENGINE ── -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-inner">
+    <div class="badge"><span class="bdot"></span>The AI Solution Engine</div>
+    <h1>Cuéntanos tu problema.<br><em>Construimos la solución.</em></h1>
+    <p class="hero-sub">No vendemos software genérico. Analizamos tu operación y construimos el flujo de IA exacto para resolver tu cuello de botella.</p>
+
+    <!-- MOTOR DE DIAGNÓSTICO -->
+    <div class="engine" id="engine">
+      <!-- Terminal header -->
+      <div class="engine-header">
+        <div class="eng-dots">
+          <div class="eng-dot r"></div>
+          <div class="eng-dot y"></div>
+          <div class="eng-dot g"></div>
+        </div>
+        <span class="eng-title">leadfast.ai/diagnóstico</span>
+      </div>
+
+      <div class="engine-body">
+        <!-- Progress bar -->
+        <div class="step-bar">
+          <div class="step-pip active" id="pip1"></div>
+          <div class="step-pip" id="pip2"></div>
+          <div class="step-pip" id="pip3"></div>
+        </div>
+
+        <!-- STEP 1 -->
+        <div class="step-panel active" id="step1">
+          <div class="step-label">Paso 1 de 3</div>
+          <div class="step-q">¿Qué tipo de negocio tienes?</div>
+          <input class="eng-input" id="biz-input" type="text" placeholder="Ej: Plomería, Clínica dental, Restaurante..." autocomplete="off">
+          <div class="chips" id="chip-grid">
+            <div class="chip" data-val="Plomería y servicios del hogar">🔧 Plomería / HVAC</div>
+            <div class="chip" data-val="Restaurante o Food Service">🍽️ Restaurante</div>
+            <div class="chip" data-val="Clínica médica o dental">🏥 Clínica</div>
+            <div class="chip" data-val="Catering y eventos">🥂 Catering</div>
+            <div class="chip" data-val="Electricistas o contratistas">⚡ Electricistas</div>
+            <div class="chip" data-val="Agencia o servicios B2B">💼 Agencia</div>
+            <div class="chip" data-val="E-commerce o tienda online">🛒 E-commerce</div>
+            <div class="chip" data-val="Otro tipo de negocio">✨ Otro</div>
+          </div>
+          <div class="eng-cta-row">
+            <span></span>
+            <button class="eng-next" id="step1-next" disabled>Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-panel" id="step2">
+          <div class="step-label">Paso 2 de 3</div>
+          <div class="step-q">¿Cuál es tu cuello de botella?</div>
+          <p class="step-hint">Descríbelo con tus propias palabras. Cuanto más específico, mejor la solución.</p>
+          <textarea class="eng-textarea" id="prob-textarea" placeholder="Ej: Pierdo 5-8 llamadas por semana porque estoy en obra. Cuando llamo de vuelta ya contrataron a otro..."></textarea>
+          <div class="char-count"><span id="char-num">0</span> / 500</div>
+          <div class="chips" style="margin-top:16px;align-items:center">
+            <span class="chip-label">Inspiración →</span>
+            <div class="chip sug" data-text="Pierdo llamadas y leads porque no puedo atender el teléfono cuando estoy trabajando en campo.">📞 Llamadas perdidas</div>
+            <div class="chip sug" data-text="Mis cotizaciones son lentas y manuales. Tardo horas en calcular y enviar propuestas.">📋 Cotizaciones lentas</div>
+            <div class="chip sug" data-text="No hago seguimiento a los leads. Se enfrían después del primer contacto.">💸 Seguimiento roto</div>
+            <div class="chip sug" data-text="Mi agenda está descontrolada: no-shows, doble booking y horarios caóticos.">📅 Agenda caótica</div>
+            <div class="chip sug" data-text="Paso demasiadas horas en papeleo y tareas repetitivas que no generan ingresos.">⚙️ Mucho admin</div>
+            <div class="chip sug" data-text="Mis clientes felices no dejan reseñas en Google.">⭐ Sin reseñas</div>
+          </div>
+          <div class="eng-cta-row">
+            <button class="eng-back" id="step2-back">← Atrás</button>
+            <button class="eng-next" id="step2-next" disabled>Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-panel" id="step3">
+          <div class="step-label">Paso 3 de 3</div>
+          <div class="step-q">¿Dónde te enviamos tu solución?</div>
+          <p class="step-hint">En <strong style="color:var(--emerald)">48 horas</strong> recibes un flujo de automatización diseñado para tu operación.</p>
+          <div class="contact-fields">
+            <input class="eng-input" id="name-input" type="text" placeholder="Tu nombre completo" autocomplete="name">
+            <input class="eng-input" id="company-input" type="text" placeholder="Nombre de tu empresa" autocomplete="organization">
+            <input class="eng-input" id="email-input" type="email" placeholder="Tu email de trabajo" autocomplete="email">
+            <input class="eng-input" id="phone-input" type="tel" placeholder="WhatsApp (ej: +1 305 000 0000)" autocomplete="tel">
+          </div>
+          <div class="eng-cta-row" style="margin-top:24px">
+            <button class="eng-back" id="step3-back">← Atrás</button>
+            <button class="eng-next" id="step3-next" disabled>Enviar solicitud →</button>
+          </div>
+        </div>
+
+        <!-- STEP 4: Processing -->
+        <div class="step-panel" id="step4">
+          <div class="proc-wrap">
+            <div class="proc-ring"></div>
+            <div style="font-size:17px;font-weight:700;color:var(--white);margin-bottom:8px">Enviando tu solicitud...</div>
+            <div class="proc-msg" id="proc-msg">Registrando información...</div>
+            <div class="proc-lines">
+              <div class="proc-line"></div>
+              <div class="proc-line"></div>
+              <div class="proc-line"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 5: Confirmation -->
+        <div class="step-panel" id="step5">
+          <div class="confirm-wrap" id="confirm-content"></div>
+        </div>
+      </div>
+    </div>
+    <!-- /ENGINE -->
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat">
+      <span class="stat-n"><span>48</span>h</span>
+      <div class="stat-l">Setup Completo</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n"><span>100</span>%</span>
+      <div class="stat-l">Personalizado</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n"><span>24</span>/7</span>
+      <div class="stat-l">Operación Automática</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n">+<span>3x</span></span>
+      <div class="stat-l">ROI Promedio Mes 1</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="section" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-tag">El Proceso</div>
+    <h2 class="sec-h">Así construimos tu solución</h2>
+    <p class="sec-p">Sin meses de implementación. Sin configuraciones complejas. Nosotros manejamos toda la complejidad técnica.</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">Paso 01</div>
+        <div class="step-ico">🎯</div>
+        <div class="step-h">Diagnóstico de tu Operación</div>
+        <div class="step-t">En una sesión de 30 minutos entendemos exactamente dónde se pierden tus ingresos y qué procesos consumen tiempo sin retorno.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Paso 02</div>
+        <div class="step-ico">⚙️</div>
+        <div class="step-h">Construimos Tu Flujo Exacto</div>
+        <div class="step-t">Diseñamos y construimos el sistema de IA personalizado. Voz, mensajes, automatizaciones — todo integrado con las herramientas que ya usas.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Paso 03</div>
+        <div class="step-ico">📈</div>
+        <div class="step-h">Activamos y Medimos</div>
+        <div class="step-t">Tu sistema va en vivo en 48 horas. Monitoreamos los resultados, ajustamos en tiempo real y te reportamos el ROI mensualmente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CASES ── -->
+<section class="cases" id="casos">
+  <div class="wrap">
+    <div class="sec-tag">Casos de Éxito</div>
+    <h2 class="sec-h">Soluciones que ya funcionan</h2>
+    <p class="sec-p" style="margin-bottom:48px">Ejemplos reales de flujos que hemos construido. El tuyo se diseña desde cero para tu operación.</p>
+    <div class="cases-grid">
+      <a href="/es/fontaneros.html" class="case-card">
+        <div class="case-icon">🔧</div>
+        <div class="case-cat">Home Services</div>
+        <div class="case-h">Recepcionista IA 24/7 para Plomería & HVAC</div>
+        <div class="case-t">Agente de voz bilingüe que contesta llamadas, clasifica emergencias, cotiza tarifas y agenda trabajos directamente.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/es/electricistas.html" class="case-card">
+        <div class="case-icon">⚡</div>
+        <div class="case-cat">Electricistas</div>
+        <div class="case-h">Triage de Emergencias + Cobro Previo</div>
+        <div class="case-t">IA que identifica el nivel de peligro, prioriza emergencias y cobra la tarifa de despacho vía Stripe antes de mover un técnico.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/es/catering.html" class="case-card">
+        <div class="case-icon">🥂</div>
+        <div class="case-cat">Catering & Eventos</div>
+        <div class="case-h">Cotizaciones Automáticas en 30 Segundos</div>
+        <div class="case-t">Motor de cálculo que lee emails de consulta, aplica tu lógica de precios exacta y envía propuestas automáticamente.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/es/hvac.html" class="case-card">
+        <div class="case-icon">❄️</div>
+        <div class="case-cat">HVAC</div>
+        <div class="case-h">Despacho Inteligente en Temporada Alta</div>
+        <div class="case-t">Sistema de triage que maneja 100+ llamadas en heatwaves sin call center, prioriza emergencias y sincroniza con ServiceTitan.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="case-card" style="border-style:dashed;justify-content:center;align-items:center;text-align:center;min-height:200px;gap:16px">
+        <div style="font-size:36px;opacity:.6">+</div>
+        <div>
+          <div class="case-h" style="margin-bottom:8px">¿Tu industria no está aquí?</div>
+          <div class="case-t" style="margin:0">Si tienes un problema operativo, podemos construir una solución.</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="cta-section">
+  <div class="wrap">
+    <div class="cta-block">
+      <h2>Tu cuello de botella<br>tiene <em>solución exacta.</em></h2>
+      <p>En 30 minutos te mostramos exactamente qué flujo de IA resolvería tu problema operativo — y cuánto recuperarías.</p>
+      <div class="cta-btns">
+        <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="btn-emerald">Agendar Sesión Gratuita →</a>
+        <a href="#casos" class="btn-ghost">Ver Ejemplos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="foot-i">
+    <div class="foot-brand">
+      <span class="logo-t">Lead<em>Fast</em></span>
+      <p>Soluciones de IA 100% personalizadas para negocios que quieren operar en piloto automático.</p>
+    </div>
+    <div class="foot-col">
+      <h5>Casos de Éxito</h5>
+      <a href="/es/fontaneros.html">Plomería & HVAC</a>
+      <a href="/es/electricistas.html">Electricistas</a>
+      <a href="/es/catering.html">Catering & Eventos</a>
+      <a href="/es/hvac.html">HVAC</a>
+    </div>
+    <div class="foot-col">
+      <h5>Empresa</h5>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank">Sesión Gratuita</a>
+      <a href="mailto:santiago@leadfastsystem.com">Contacto</a>
+    </div>
+    <div class="foot-col">
+      <h5>Legal</h5>
+      <a href="https://portal.leadfastsystem.com/privacy" target="_blank">Política de Privacidad</a>
+      <a href="https://portal.leadfastsystem.com/terms" target="_blank">Términos de Servicio</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 LeadFast AI. Todos los derechos reservados.</span>
+    <div class="foot-legal"><a href="https://portal.leadfastsystem.com/privacy" target="_blank">Privacidad</a><a href="https://portal.leadfastsystem.com/terms" target="_blank">Términos</a></div>
+  </div>
+</footer>
+
+<script>
+var COOKIE_KEY="leadfast_cookies";function getCookieConsent(){try{return JSON.parse(localStorage.getItem(COOKIE_KEY))}catch(e){return null}}function setCookieConsent(a){localStorage.setItem(COOKIE_KEY,JSON.stringify({accepted:a,timestamp:new Date().toISOString()}))}function showCookieBanner(){var b=document.getElementById("cookie-banner");if(b)b.classList.add("show")}function hideCookieBanner(){var b=document.getElementById("cookie-banner");if(b)b.classList.remove("show")}function acceptCookies(){setCookieConsent(true);hideCookieBanner()}function rejectCookies(){setCookieConsent(false);hideCookieBanner()}document.addEventListener("DOMContentLoaded",function(){var c=getCookieConsent();if(!c){setTimeout(showCookieBanner,1500)}});
+const WEBHOOK_URL = 'https://leadfastsystem.app.n8n.cloud/webhook/61f59e0b-ab31-4c10-b584-0cca2c10c228';
+
+let bizValue = '', probValue = '', nameValue = '', emailValue = '', phoneValue = '', companyValue = '';
+
+const step1     = document.getElementById('step1');
+const step2     = document.getElementById('step2');
+const step3     = document.getElementById('step3');
+const step4     = document.getElementById('step4');
+const step5     = document.getElementById('step5');
+const bizInput  = document.getElementById('biz-input');
+const probTA    = document.getElementById('prob-textarea');
+const nameInp   = document.getElementById('name-input');
+const emailInp  = document.getElementById('email-input');
+const phoneInp  = document.getElementById('phone-input');
+const companyInp = document.getElementById('company-input');
+const s1Next    = document.getElementById('step1-next');
+const s2Next    = document.getElementById('step2-next');
+const s2Back    = document.getElementById('step2-back');
+const s3Next    = document.getElementById('step3-next');
+const s3Back    = document.getElementById('step3-back');
+const procMsg   = document.getElementById('proc-msg');
+const charNum   = document.getElementById('char-num');
+const pip1      = document.getElementById('pip1');
+const pip2      = document.getElementById('pip2');
+const pip3      = document.getElementById('pip3');
+
+function goTo(n) {
+  [step1,step2,step3,step4,step5].forEach(function(s){ s.classList.remove('active'); });
+  document.getElementById('step'+n).classList.add('active');
+  pip1.className = 'step-pip' + (n > 1 ? ' done' : ' active');
+  pip2.className = 'step-pip' + (n > 2 ? ' done' : (n === 2 ? ' active' : ''));
+  pip3.className = 'step-pip' + (n > 3 ? ' done' : (n === 3 ? ' active' : ''));
+}
+
+var industryChips = document.querySelectorAll('#chip-grid .chip');
+industryChips.forEach(function(c) {
+  c.addEventListener('click', function() {
+    industryChips.forEach(function(x){ x.classList.remove('sel'); });
+    c.classList.add('sel');
+    bizValue = c.getAttribute('data-val');
+    bizInput.value = bizValue;
+    s1Next.disabled = false;
+  });
+});
+
+bizInput.addEventListener('input', function() {
+  var v = bizInput.value.trim();
+  if (v.length > 0) {
+    bizValue = v;
+    s1Next.disabled = false;
+    industryChips.forEach(function(x){ x.classList.remove('sel'); });
+  } else {
+    bizValue = '';
+    s1Next.disabled = true;
+  }
+});
+
+s1Next.addEventListener('click', function(){ goTo(2); });
+
+var sugChips = document.querySelectorAll('.chip.sug');
+sugChips.forEach(function(c) {
+  c.addEventListener('click', function() {
+    probTA.value = c.getAttribute('data-text');
+    probValue = probTA.value.trim();
+    charNum.textContent = probTA.value.length;
+    s2Next.disabled = probValue.length < 20;
+    probTA.focus();
+  });
+});
+
+probTA.addEventListener('input', function() {
+  probValue = probTA.value.trim();
+  charNum.textContent = probTA.value.length;
+  s2Next.disabled = probValue.length < 20;
+});
+
+s2Back.addEventListener('click', function(){ goTo(1); });
+s2Next.addEventListener('click', function(){ goTo(3); });
+
+function validateContact() {
+  nameValue    = nameInp.value.trim();
+  companyValue = companyInp.value.trim();
+  emailValue   = emailInp.value.trim();
+  phoneValue   = phoneInp.value.trim();
+  var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailValue);
+  s3Next.disabled = !(nameValue.length > 1 && companyValue.length > 1 && emailOk && phoneValue.length > 5);
+}
+
+[nameInp, companyInp, emailInp, phoneInp].forEach(function(el){
+  el.addEventListener('input', validateContact);
+});
+
+s3Back.addEventListener('click', function(){ goTo(2); });
+s3Next.addEventListener('click', function(){
+  goTo(4);
+  submitForm();
+});
+
+function submitForm() {
+  var msgs = [
+    'Registrando información...',
+    'Preparando diagnóstico...',
+    'Asignando equipo de soluciones...',
+    'Confirmando recepción...'
+  ];
+  var i = 0;
+  var iv = setInterval(function(){
+    i++;
+    if (i < msgs.length) procMsg.textContent = msgs[i];
+    else clearInterval(iv);
+  }, 650);
+
+  var payload = {
+    industry:  bizValue,
+    problem:   probValue,
+    name:      nameValue,
+    business:  companyValue,
+    email:     emailValue,
+    phone:     phoneValue,
+    timestamp: new Date().toISOString(),
+    source:    'leadform_es',
+    language:  'Spanish'
+  };
+
+  fetch(WEBHOOK_URL, {
+    method:  'POST',
+    headers: {'Content-Type':'application/json'},
+    body:    JSON.stringify(payload)
+  }).catch(function(e){ console.warn('Webhook:', e); });
+
+  setTimeout(function(){
+    clearInterval(iv);
+    showConfirm();
+    goTo(5);
+  }, 2600);
+
+  if (typeof gtag === 'function') {
+    gtag('event','form_submitted',{event_category:'diagnostic',business_type:bizValue});
+  }
+}
+
+function showConfirm() {
+  var firstName = nameValue.split(' ')[0] || nameValue;
+  var box = document.getElementById('confirm-content');
+  box.innerHTML =
+    '<span class="confirm-icon">✓</span>' +
+    '<div class="confirm-badge">Solicitud recibida</div>' +
+    '<div class="confirm-title">¡Listo, ' + firstName + '!<br>Tu solución está en proceso.</div>' +
+    '<p class="confirm-sub">Nuestro equipo analizará tu operación y diseñará un flujo de IA personalizado para <strong style="color:var(--emerald)">' + bizValue + '</strong>.</p>' +
+    '<div class="confirm-timeline">' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>Ahora</strong> — Recibimos tu diagnóstico</div></div>' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>En horas</strong> — Análisis de tu cuello de botella</div></div>' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>48 horas</strong> — Tu solución en <em style="color:var(--emerald)">' + emailValue + '</em></div></div>' +
+    '</div>' +
+    '<button class="confirm-restart" onclick="resetEngine()">↩ Enviar otro problema</button>';
+  setTimeout(function(){
+    var w = document.querySelector('.confirm-wrap');
+    if (w) w.classList.add('show');
+  }, 120);
+}
+
+function resetEngine() {
+  bizValue = probValue = nameValue = emailValue = phoneValue = companyValue = '';
+  bizInput.value = '';
+  probTA.value = '';
+  nameInp.value = '';
+  emailInp.value = '';
+  phoneInp.value = '';
+  companyInp.value = '';
+  charNum.textContent = '0';
+  document.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('sel'); });
+  s1Next.disabled = true;
+  s2Next.disabled = true;
+  s3Next.disabled = true;
+  goTo(1);
+}
+
+window.addEventListener('scroll', function(){
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 30);
+}, {passive:true});
+
+var ham = document.getElementById('ham');
+var mob = document.getElementById('mob');
+ham.addEventListener('click', function(){
+  ham.classList.toggle('open');
+  mob.classList.toggle('open');
+});
+document.querySelectorAll('.mob-menu a').forEach(function(a){
+  a.addEventListener('click', function(){
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>

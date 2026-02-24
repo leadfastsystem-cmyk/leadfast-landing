@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadFast AI — Soluciones de IA 100% Personalizadas para Tu Negocio</title>
+<meta name="description" content="No vendemos software genérico. Analizamos tu operación y construimos el flujo de IA exacto para resolver tu cuello de botella. Agenda una sesión gratuita.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.leadfastsystem.com/es">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.leadfastsystem.com/es">
+<meta property="og:title" content="LeadFast AI — El Motor de Soluciones IA para Tu Negocio">
+<meta property="og:description" content="Cuéntanos tu problema operativo. Nosotros construimos el flujo de IA exacto para resolverlo. 100% personalizado, 48h de setup.">
+<meta property="og:site_name" content="LeadFast AI">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230A1628'/%3E%3Crect x='17' y='19' width='30' height='25' rx='7' fill='%23162235'/%3E%3Ccircle cx='25' cy='30' r='4.5' fill='%23F0C040'/%3E%3Ccircle cx='39' cy='30' r='4.5' fill='%23F0C040'/%3E%3Cpath d='M22 40 Q32 45 42 40' stroke='%23C9960C' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Cline x1='32' y1='19' x2='32' y2='12' stroke='%23C9960C' stroke-width='2'/%3E%3Ccircle cx='32' cy='11' r='3' fill='%23F0C040'/%3E%3C/svg%3E">
+
+<!-- GTM -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-P472LLBJ');</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-38122REPM1"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-38122REPM1');</script>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+
+<style>
+/* =============================================
+   LEADFAST AI — THE AI SOLUTION ENGINE
+   Design: Refined tech-minimal, navy + cream + gold
+   ============================================= */
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#F5F4F0; --white:#fff;
+  --navy:#0A1628; --navy-mid:#162235; --navy-light:#1E3050;
+  --gold:#C9960C; --gold-light:#F0C040; --gold-bg:#FDF8EC; --gold-border:#E8D49A;
+  --text:#1A1A1A; --text-mid:#3D3D3D; --muted:#6B7280;
+  --border:#E4E2DC; --border-dark:rgba(255,255,255,.1);
+  --green:#22c55e; --radius:16px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--text);font-family:'DM Sans',sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;transition:background .3s,box-shadow .3s}
+nav.scrolled{background:rgba(10,22,40,.95);backdrop-filter:blur(20px);box-shadow:0 1px 0 var(--border-dark)}
+.nav-i{max-width:1200px;margin:0 auto;padding:0 32px;height:68px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo-svg{width:30px;height:30px;flex-shrink:0}
+.logo-t{font-family:'Outfit',sans-serif;font-weight:800;font-size:19px;color:#fff}
+.logo-t em{font-style:normal;color:var(--gold-light)}
+.nav-r{display:flex;align-items:center;gap:24px}
+.nav-link{color:rgba(255,255,255,.55);font-size:14px;font-weight:500;text-decoration:none;transition:color .2s}
+.nav-link:hover{color:#fff}
+.nav-btn{background:var(--gold);color:var(--navy);font-family:'Outfit',sans-serif;font-weight:700;font-size:13px;padding:10px 22px;border-radius:100px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.nav-btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,150,12,.4)}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:6px}
+.ham span{display:block;width:22px;height:2px;background:rgba(255,255,255,.8);border-radius:2px;transition:.3s}
+.ham.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.ham.open span:nth-child(2){opacity:0}
+.ham.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-menu{display:none;position:fixed;top:68px;left:0;right:0;background:var(--navy);border-bottom:1px solid var(--border-dark);z-index:199;padding:20px 24px 28px;flex-direction:column;gap:0}
+.mob-menu.open{display:flex}
+.mob-menu a{color:rgba(255,255,255,.8);font-size:16px;font-weight:600;padding:14px 0;border-bottom:1px solid var(--border-dark);text-decoration:none;font-family:'Outfit',sans-serif;display:block}
+.mob-menu a:last-child{border:none;margin-top:12px;background:var(--gold);color:var(--navy);text-align:center;border-radius:12px;padding:14px}
+@media(max-width:840px){.ham{display:flex}.nav-r .nav-link,.nav-r .nav-btn{display:none}.nav-i{padding:0 16px}}
+
+/* ── HERO ── */
+.hero{min-height:100vh;background:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:100px 24px 80px;position:relative;overflow:hidden;text-align:center}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:72px 72px;pointer-events:none}
+.hero-glow{position:absolute;top:-80px;left:50%;transform:translateX(-50%);width:900px;height:600px;background:radial-gradient(ellipse,rgba(201,150,12,.1),transparent 65%);pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:800px;width:100%}
+
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(240,192,64,.08);border:1px solid rgba(240,192,64,.25);border-radius:100px;padding:7px 18px;font-size:11px;font-weight:700;color:var(--gold-light);letter-spacing:.1em;text-transform:uppercase;margin-bottom:28px;opacity:0;animation:fadeUp .7s .1s both}
+.bdot{width:6px;height:6px;background:var(--gold-light);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+
+.hero h1{font-family:'Outfit',sans-serif;font-size:clamp(40px,6.5vw,78px);font-weight:900;line-height:1.05;letter-spacing:-.04em;color:#fff;margin-bottom:22px;opacity:0;animation:fadeUp .7s .2s both}
+.hero h1 em{font-style:normal;color:var(--gold-light)}
+
+.hero-sub{font-size:clamp(15px,1.8vw,18px);color:rgba(255,255,255,.5);max-width:540px;margin:0 auto 56px;line-height:1.7;font-weight:300;opacity:0;animation:fadeUp .7s .3s both}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── DIAGNOSTIC ENGINE ── */
+.engine{background:var(--navy-mid);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:36px;max-width:680px;margin:0 auto;text-align:left;opacity:0;animation:fadeUp .7s .45s both;box-shadow:0 40px 80px rgba(0,0,0,.5)}
+.engine-header{display:flex;align-items:center;gap:10px;margin-bottom:28px}
+.eng-dots{display:flex;gap:6px}
+.eng-dot{width:10px;height:10px;border-radius:50%}
+.eng-dot.r{background:#ff5f57}
+.eng-dot.y{background:#febc2e}
+.eng-dot.g{background:#28c840}
+.eng-title{font-size:11px;color:rgba(255,255,255,.3);font-family:'DM Sans',monospace;letter-spacing:.06em;margin-left:6px}
+
+/* Step indicators */
+.step-bar{display:flex;gap:8px;margin-bottom:28px}
+.step-pip{height:3px;flex:1;border-radius:100px;background:rgba(255,255,255,.1);transition:background .4s}
+.step-pip.done{background:var(--gold)}
+.step-pip.active{background:rgba(240,192,64,.5)}
+
+/* Step content */
+.step-panel{display:none}
+.step-panel.active{display:block}
+
+.step-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.step-q{font-family:'Outfit',sans-serif;font-size:22px;font-weight:800;color:#fff;margin-bottom:20px;letter-spacing:-.02em;line-height:1.25}
+
+/* Text input */
+.eng-input{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 18px;font-size:15px;color:#fff;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s}
+.eng-input::placeholder{color:rgba(255,255,255,.3)}
+.eng-input:focus{border-color:rgba(240,192,64,.5)}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.1);border-radius:100px;padding:8px 16px;font-size:13px;color:rgba(255,255,255,.7);cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;font-weight:500;white-space:nowrap}
+.chip:hover{border-color:rgba(240,192,64,.4);color:#fff;background:rgba(240,192,64,.08)}
+.chip.sel{background:rgba(240,192,64,.15);border-color:var(--gold-light);color:var(--gold-light)}
+
+/* Free-text problem textarea */
+.eng-textarea{width:100%;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.1);border-radius:12px;padding:14px 18px;font-size:15px;color:#fff;font-family:'DM Sans',sans-serif;outline:none;transition:border-color .2s;resize:vertical;min-height:110px;line-height:1.6}
+.eng-textarea::placeholder{color:rgba(255,255,255,.3)}
+.eng-textarea:focus{border-color:rgba(240,192,64,.5)}
+.step-hint{font-size:13px;color:rgba(255,255,255,.4);margin-bottom:14px;font-weight:300;line-height:1.5}
+.chip-label{font-size:11px;color:rgba(255,255,255,.3);font-weight:600;letter-spacing:.06em;text-transform:uppercase;align-self:center;white-space:nowrap}
+.chip.sug{font-size:12px;padding:6px 13px}
+/* Contact fields */
+.contact-fields{display:flex;flex-direction:column;gap:10px;margin-bottom:4px}
+/* Character counter */
+.char-count{font-size:11px;color:rgba(255,255,255,.25);text-align:right;margin-top:6px;font-family:monospace}
+
+/* CTA row */
+.eng-cta-row{display:flex;align-items:center;justify-content:space-between;margin-top:24px;gap:12px}
+.eng-back{background:none;border:none;color:rgba(255,255,255,.4);font-size:13px;cursor:pointer;padding:0;font-family:'DM Sans',sans-serif;transition:color .2s;display:flex;align-items:center;gap:6px}
+.eng-back:hover{color:rgba(255,255,255,.8)}
+.eng-next{background:var(--gold);color:var(--navy);font-family:'Outfit',sans-serif;font-weight:700;font-size:14px;padding:12px 28px;border-radius:100px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;flex-shrink:0}
+.eng-next:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,150,12,.4)}
+.eng-next:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* Processing state */
+.proc-wrap{text-align:center;padding:24px 0}
+.proc-ring{width:56px;height:56px;border-radius:50%;border:2px solid rgba(255,255,255,.1);border-top-color:var(--gold-light);animation:spin 1s linear infinite;margin:0 auto 20px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.proc-lines{display:flex;flex-direction:column;gap:8px;margin-top:20px}
+.proc-line{height:10px;border-radius:100px;background:rgba(255,255,255,.06);overflow:hidden;position:relative}
+.proc-line::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(240,192,64,.3),transparent);animation:shimmer 1.4s infinite}
+.proc-line:nth-child(1){width:70%}
+.proc-line:nth-child(2){width:55%}
+.proc-line:nth-child(3){width:80%}
+@keyframes shimmer{from{transform:translateX(-100%)}to{transform:translateX(200%)}  }
+.proc-msg{font-size:13px;color:rgba(255,255,255,.4);font-family:monospace;margin-top:4px;min-height:20px}
+
+/* Confirmation screen */
+.confirm-wrap{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;text-align:center;padding:8px 0 4px}
+.confirm-wrap.show{opacity:1;transform:translateY(0)}
+.confirm-icon{font-size:48px;margin-bottom:16px;display:block}
+.confirm-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.3);border-radius:100px;padding:6px 14px;font-size:11px;font-weight:700;color:var(--green);letter-spacing:.06em;text-transform:uppercase;margin-bottom:18px}
+.confirm-title{font-family:'Outfit',sans-serif;font-size:24px;font-weight:900;color:#fff;margin-bottom:12px;letter-spacing:-.03em;line-height:1.2}
+.confirm-sub{font-size:14px;color:rgba(255,255,255,.5);line-height:1.65;font-weight:300;max-width:360px;margin:0 auto 24px}
+.confirm-timeline{background:rgba(240,192,64,.07);border:1px solid rgba(240,192,64,.18);border-radius:12px;padding:16px 20px;margin-bottom:20px;text-align:left}
+.confirm-tl-row{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.confirm-tl-row:last-child{margin-bottom:0}
+.tl-dot{width:8px;height:8px;border-radius:50%;background:var(--gold-light);flex-shrink:0}
+.tl-text{font-size:13px;color:rgba(255,255,255,.6);font-weight:300}
+.tl-text strong{color:#fff;font-weight:600}
+.confirm-restart{background:none;border:none;color:rgba(255,255,255,.3);font-size:12px;cursor:pointer;font-family:'DM Sans',sans-serif;transition:color .2s;display:block;width:100%;text-align:center;margin-top:4px}
+.confirm-restart:hover{color:rgba(255,255,255,.6)}
+
+/* ── STATS ── */
+.stats{background:var(--navy);padding:60px 24px;border-top:1px solid rgba(255,255,255,.06)}
+.stats-inner{max-width:1100px;margin:0 auto;display:flex;gap:0;flex-wrap:wrap;justify-content:center}
+.stat{flex:1;min-width:180px;text-align:center;padding:28px;border-right:1px solid rgba(255,255,255,.06)}
+.stat:last-child{border-right:none}
+.stat-n{font-family:'Outfit',sans-serif;font-size:44px;font-weight:900;color:#fff;letter-spacing:-.04em;display:block}
+.stat-n span{color:var(--gold-light)}
+.stat-l{font-size:12px;color:rgba(255,255,255,.35);text-transform:uppercase;letter-spacing:.06em;margin-top:6px;font-weight:400}
+@media(max-width:700px){.stat{min-width:50%;border-right:none;border-bottom:1px solid rgba(255,255,255,.06)}.stat:nth-child(odd){border-right:1px solid rgba(255,255,255,.06)}}
+
+/* ── HOW IT WORKS ── */
+.section{padding:100px 24px}
+.wrap{max-width:1100px;margin:0 auto}
+.sec-tag{display:inline-flex;align-items:center;gap:8px;background:var(--gold-bg);border:1px solid var(--gold-border);border-radius:100px;padding:6px 16px;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.sec-h{font-family:'Outfit',sans-serif;font-size:clamp(30px,4vw,48px);font-weight:800;letter-spacing:-.03em;color:var(--navy);margin-bottom:16px;line-height:1.1}
+.sec-p{font-size:17px;color:var(--muted);line-height:1.7;font-weight:300;max-width:480px;margin-bottom:60px}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media(max-width:720px){.steps-grid{grid-template-columns:1fr}}
+.step-card{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:32px 28px;position:relative}
+.step-num{font-family:'Outfit',sans-serif;font-size:11px;font-weight:800;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+.step-ico{width:48px;height:48px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px}
+.step-h{font-family:'Outfit',sans-serif;font-size:18px;font-weight:800;color:var(--navy);margin-bottom:8px;letter-spacing:-.02em}
+.step-t{font-size:14px;color:var(--muted);line-height:1.65;font-weight:300}
+.connector{position:absolute;right:-14px;top:50px;width:28px;height:2px;background:var(--gold-border);display:none}
+@media(min-width:721px){.step-card:not(:last-child) .connector{display:block}}
+
+/* ── CASES (Vertical pages) ── */
+.cases{padding:0 24px 100px}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:0}
+.case-card{background:#fff;border:1.5px solid var(--border);border-radius:20px;padding:28px;text-decoration:none;transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column}
+.case-card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(10,22,40,.1);border-color:var(--navy)}
+.case-icon{font-size:28px;margin-bottom:16px}
+.case-cat{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+.case-h{font-family:'Outfit',sans-serif;font-size:18px;font-weight:800;color:var(--navy);margin-bottom:8px;letter-spacing:-.02em;line-height:1.25}
+.case-t{font-size:13px;color:var(--muted);line-height:1.6;font-weight:300;margin-bottom:20px;flex:1}
+.case-link{font-size:12px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:.06em;display:flex;align-items:center;gap:6px}
+.case-link::after{content:'→';transition:transform .2s}
+.case-card:hover .case-link::after{transform:translateX(4px)}
+
+/* ── FINAL CTA ── */
+.cta-section{padding:0 24px 100px}
+.cta-block{background:var(--navy);border-radius:28px;padding:80px 60px;text-align:center;position:relative;overflow:hidden;max-width:900px;margin:0 auto}
+.cta-block::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:600px;height:400px;background:radial-gradient(ellipse,rgba(201,150,12,.12),transparent 65%);pointer-events:none}
+.cta-block h2{font-family:'Outfit',sans-serif;font-size:clamp(32px,4.5vw,52px);font-weight:900;color:#fff;letter-spacing:-.04em;margin-bottom:18px;line-height:1.05;position:relative}
+.cta-block h2 em{font-style:normal;color:var(--gold-light)}
+.cta-block p{font-size:17px;color:rgba(255,255,255,.5);font-weight:300;max-width:440px;margin:0 auto 40px;line-height:1.7;position:relative}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+.btn-gold{background:var(--gold);color:var(--navy);font-family:'Outfit',sans-serif;font-weight:700;font-size:15px;padding:16px 36px;border-radius:100px;text-decoration:none;transition:transform .2s,box-shadow .2s;display:inline-block}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(201,150,12,.4)}
+.btn-ghost{background:rgba(255,255,255,.08);color:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.15);font-family:'Outfit',sans-serif;font-weight:600;font-size:15px;padding:16px 36px;border-radius:100px;text-decoration:none;transition:background .2s;display:inline-block}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+@media(max-width:600px){.cta-block{padding:52px 28px}.cta-btns{flex-direction:column}.btn-gold,.btn-ghost{text-align:center}}
+
+/* ── FOOTER ── */
+footer{background:#060F1D;border-top:1px solid rgba(255,255,255,.05);padding:52px 24px}
+.foot-i{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+.foot-brand .logo-t{font-size:18px}
+.foot-brand p{font-size:13px;color:rgba(255,255,255,.3);margin-top:10px;line-width:1.6;max-width:220px;font-weight:300}
+.foot-col h5{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.6);margin-bottom:16px}
+.foot-col a{display:block;font-size:14px;color:rgba(255,255,255,.4);text-decoration:none;margin-bottom:10px;transition:color .2s;font-weight:300}
+.foot-col a:hover{color:rgba(255,255,255,.8)}
+.foot-bottom{max-width:1100px;margin:40px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.05);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.foot-bottom span{font-size:12px;color:rgba(255,255,255,.2)}
+
+/* ── UTILITIES ── */
+.txt-center{text-align:center}
+</style>
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P472LLBJ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- ── NAVIGATION ── -->
+<nav id="nav">
+  <div class="nav-i">
+    <a href="/" class="logo">
+      <svg class="logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="32" cy="32" r="32" fill="#0A1628"/>
+        <rect x="17" y="19" width="30" height="25" rx="7" fill="#162235"/>
+        <circle cx="25" cy="30" r="4.5" fill="#F0C040"/>
+        <circle cx="39" cy="30" r="4.5" fill="#F0C040"/>
+        <path d="M22 40 Q32 45 42 40" stroke="#C9960C" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <line x1="32" y1="19" x2="32" y2="12" stroke="#C9960C" stroke-width="2"/>
+        <circle cx="32" cy="11" r="3" fill="#F0C040"/>
+      </svg>
+      <span class="logo-t">Lead<em>Fast</em> AI</span>
+    </a>
+    <div class="nav-r">
+      <a href="#como-funciona" class="nav-link">Cómo Funciona</a>
+      <a href="#casos" class="nav-link">Casos de Éxito</a>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="nav-btn">Sesión Gratuita →</a>
+    </div>
+    <button class="ham" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mob-menu" id="mob">
+  <a href="#como-funciona">Cómo Funciona</a>
+  <a href="#casos">Casos de Éxito</a>
+  <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank">Sesión Gratuita →</a>
+</div>
+
+<!-- ── HERO + DIAGNOSTIC ENGINE ── -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="badge"><span class="bdot"></span>The AI Solution Engine</div>
+    <h1>Cuéntanos tu problema.<br><em>Construimos la solución.</em></h1>
+    <p class="hero-sub">No vendemos software genérico. Analizamos tu operación y construimos el flujo de IA exacto para resolver tu cuello de botella.</p>
+
+    <!-- MOTOR DE DIAGNÓSTICO -->
+    <div class="engine" id="engine">
+      <!-- Barra de "terminal" -->
+      <div class="engine-header">
+        <div class="eng-dots">
+          <div class="eng-dot r"></div>
+          <div class="eng-dot y"></div>
+          <div class="eng-dot g"></div>
+        </div>
+        <span class="eng-title">leadfast.ai/diagnóstico</span>
+      </div>
+
+      <!-- Barra de progreso -->
+      <div class="step-bar">
+        <div class="step-pip active" id="pip1"></div>
+        <div class="step-pip" id="pip2"></div>
+        <div class="step-pip" id="pip3"></div>
+      </div>
+
+      <!-- PASO 1: ¿Qué negocio tienes? -->
+      <div class="step-panel active" id="step1">
+        <div class="step-label">Paso 1 de 3</div>
+        <div class="step-q">¿Qué tipo de negocio tienes?</div>
+        <input class="eng-input" id="biz-input" type="text" placeholder="Ej: Plomería, Clínica dental, Restaurante, Agencia..." autocomplete="off">
+        <div class="chips" id="chip-grid">
+          <div class="chip" data-val="Plomería y servicios del hogar">🔧 Plomería / HVAC</div>
+          <div class="chip" data-val="Restaurante o Food Service">🍽️ Restaurante</div>
+          <div class="chip" data-val="Clínica médica o dental">🏥 Clínica / Médico</div>
+          <div class="chip" data-val="Catering y eventos">🥂 Catering & Eventos</div>
+          <div class="chip" data-val="Electricistas o contratistas">⚡ Electricistas</div>
+          <div class="chip" data-val="Agencia o servicios B2B">💼 Agencia / B2B</div>
+          <div class="chip" data-val="E-commerce o tienda online">🛒 E-commerce</div>
+          <div class="chip" data-val="Otro tipo de negocio">✨ Otro</div>
+        </div>
+        <div class="eng-cta-row">
+          <span></span>
+          <button class="eng-next" id="step1-next" disabled>Siguiente →</button>
+        </div>
+      </div>
+
+      <!-- PASO 2: Describe tu problema en tus propias palabras -->
+      <div class="step-panel" id="step2">
+        <div class="step-label">Paso 2 de 3</div>
+        <div class="step-q">¿Cuál es tu cuello de botella?</div>
+        <p class="step-hint">Descríbelo con tus propias palabras. Cuanto más específico, mejor la solución que diseñamos.</p>
+        <textarea class="eng-textarea" id="prob-textarea" placeholder="Ej: Pierdo 5-8 llamadas por semana porque estoy en obra. Cuando llamo de vuelta ya contrataron a otro. Necesito que alguien conteste por mí y agende directamente..."></textarea>
+        <div class="char-count"><span id="char-num">0</span> / 500 caracteres</div>
+        <div class="chips" style="margin-top:14px;align-items:center">
+          <span class="chip-label">Inspiración →</span>
+          <div class="chip sug" data-text="Pierdo llamadas y leads porque no puedo atender el teléfono cuando estoy trabajando en campo.">📞 Llamadas perdidas</div>
+          <div class="chip sug" data-text="Mis cotizaciones son lentas y manuales. Tardo horas en calcular y enviar propuestas y cuando respondo ya eligieron a otro.">📋 Cotizaciones lentas</div>
+          <div class="chip sug" data-text="No hago seguimiento a los leads. Se enfrían después del primer contacto y no vuelven a responder.">💸 Seguimiento roto</div>
+          <div class="chip sug" data-text="Mi agenda está descontrolada: tengo no-shows constantes, doble booking y horarios caóticos que me hacen perder tiempo.">📅 Agenda caótica</div>
+          <div class="chip sug" data-text="Paso demasiadas horas en papeleo, data entry y tareas repetitivas que no generan ingresos directos.">⚙️ Mucho admin</div>
+          <div class="chip sug" data-text="Mis clientes felices no dejan reseñas en Google y no tengo una estrategia de reputación online.">⭐ Sin reseñas</div>
+        </div>
+        <div class="eng-cta-row">
+          <button class="eng-back" id="step2-back">← Atrás</button>
+          <button class="eng-next" id="step2-next" disabled>Siguiente →</button>
+        </div>
+      </div>
+
+      <!-- PASO 3: Datos de contacto -->
+      <div class="step-panel" id="step3">
+        <div class="step-label">Paso 3 de 3</div>
+        <div class="step-q">¿Dónde te enviamos tu solución?</div>
+        <p class="step-hint">En <strong style="color:var(--gold-light)">48 horas</strong> recibes un flujo de automatización diseñado específicamente para tu operación y tu problema.</p>
+        <div class="contact-fields">
+  <input class="eng-input" id="name-input" type="text" placeholder="Tu nombre completo" autocomplete="name">
+  <input class="eng-input" id="company-input" type="text" placeholder="Nombre de tu empresa" autocomplete="organization">
+  <input class="eng-input" id="email-input" type="email" placeholder="Tu email de trabajo" autocomplete="email">
+  <input class="eng-input" id="phone-input" type="tel" placeholder="WhatsApp (ej: +1 305 000 0000)" autocomplete="tel">
+</div>
+        <div class="eng-cta-row" style="margin-top:20px">
+          <button class="eng-back" id="step3-back">← Atrás</button>
+          <button class="eng-next" id="step3-next" disabled>Enviar &amp; recibir solución →</button>
+        </div>
+      </div>
+
+      <!-- PASO 4: Enviando (real) -->
+      <div class="step-panel" id="step4">
+        <div class="proc-wrap">
+          <div class="proc-ring"></div>
+          <div style="font-family:'Outfit',sans-serif;font-size:16px;font-weight:700;color:#fff;margin-bottom:8px">Enviando tu solicitud...</div>
+          <div class="proc-msg" id="proc-msg">Registrando tu información...</div>
+          <div class="proc-lines">
+            <div class="proc-line"></div>
+            <div class="proc-line"></div>
+            <div class="proc-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASO 5: Confirmación -->
+      <div class="step-panel" id="step5">
+        <div class="confirm-wrap" id="confirm-content">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </div>
+    <!-- /ENGINE -->
+  </div>
+</section>
+
+<!-- ── STATS ── -->
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat">
+      <span class="stat-n"><span>48</span>h</span>
+      <div class="stat-l">Setup Completo</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n"><span>100</span>%</span>
+      <div class="stat-l">Personalizado</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n"><span>24</span>/7</span>
+      <div class="stat-l">Operación Automática</div>
+    </div>
+    <div class="stat">
+      <span class="stat-n">+<span>3x</span></span>
+      <div class="stat-l">ROI Promedio Mes 1</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="section" id="como-funciona">
+  <div class="wrap">
+    <div class="sec-tag">🔧 El Proceso</div>
+    <h2 class="sec-h">Así construimos tu solución</h2>
+    <p class="sec-p">Sin meses de implementación. Sin configuraciones complejas. Nosotros manejamos toda la complejidad técnica.</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="connector"></div>
+        <div class="step-num">Paso 01</div>
+        <div class="step-ico">🎯</div>
+        <div class="step-h">Diagnóstico de tu Operación</div>
+        <div class="step-t">En una sesión de 30 minutos entendemos exactamente dónde se pierden tus ingresos y qué procesos consumen tiempo sin retorno.</div>
+      </div>
+      <div class="step-card">
+        <div class="connector"></div>
+        <div class="step-num">Paso 02</div>
+        <div class="step-ico">⚙️</div>
+        <div class="step-h">Construimos Tu Flujo Exacto</div>
+        <div class="step-t">Diseñamos y construimos el sistema de IA personalizado para tu negocio. Voz, mensajes, automatizaciones — todo integrado con las herramientas que ya usas.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">Paso 03</div>
+        <div class="step-ico">📈</div>
+        <div class="step-h">Activamos y Medimos</div>
+        <div class="step-t">Tu sistema va en vivo en 48 horas. Monitoreamos los resultados, ajustamos en tiempo real y te reportamos el ROI mensualmente.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CASOS DE ÉXITO / VERTICAL PAGES ── -->
+<section class="cases" id="casos">
+  <div class="wrap">
+    <div class="sec-tag">🏆 Casos de Éxito</div>
+    <h2 class="sec-h">Soluciones que ya funcionan</h2>
+    <p class="sec-p" style="margin-bottom:44px">Ejemplos reales de flujos que hemos construido. El tuyo se diseña desde cero para tu operación.</p>
+    <div class="cases-grid">
+      <a href="/plumbers.html" class="case-card">
+        <div class="case-icon">🔧</div>
+        <div class="case-cat">Home Services</div>
+        <div class="case-h">Recepcionista IA 24/7 para Plomería & HVAC</div>
+        <div class="case-t">Agente de voz bilingüe que contesta llamadas, clasifica emergencias, cotiza tarifas y agenda trabajos directamente en el calendario.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/electricians.html" class="case-card">
+        <div class="case-icon">⚡</div>
+        <div class="case-cat">Electricistas</div>
+        <div class="case-h">Triage de Emergencias + Cobro Previo al Despacho</div>
+        <div class="case-t">IA que identifica el nivel de peligro, prioriza emergencias y cobra la tarifa de despacho vía Stripe antes de mover un técnico.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/catering.html" class="case-card">
+        <div class="case-icon">🥂</div>
+        <div class="case-cat">Catering & Eventos</div>
+        <div class="case-h">Cotizaciones Automáticas en 30 Segundos</div>
+        <div class="case-t">Motor de cálculo que lee emails de consulta, aplica tu lógica de precios exacta y envía propuestas de marca automáticamente.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="/hvac.html" class="case-card">
+        <div class="case-icon">❄️</div>
+        <div class="case-cat">HVAC</div>
+        <div class="case-h">Despacho Inteligente en Temporada Alta</div>
+        <div class="case-t">Sistema de triage que maneja 100+ llamadas en heatwaves sin call center, prioriza emergencias y sincroniza con ServiceTitan.</div>
+        <div class="case-link">Ver caso completo</div>
+      </a>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="case-card" style="border-style:dashed;background:transparent;justify-content:center;align-items:center;text-align:center;min-height:200px;gap:16px">
+        <div style="font-size:36px">➕</div>
+        <div>
+          <div class="case-h" style="margin-bottom:6px">¿Tu industria no está aquí?</div>
+          <div class="case-t" style="margin:0">Si tienes un problema operativo, podemos construir una solución. Agenda una sesión para explorarlo.</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="cta-section">
+  <div class="wrap">
+    <div class="cta-block">
+      <h2>Tu cuello de botella<br>tiene <em>solución exacta.</em></h2>
+      <p>En 30 minutos te mostramos exactamente qué flujo de IA resolvería tu problema operativo — y cuánto recuperarías.</p>
+      <div class="cta-btns">
+        <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank" class="btn-gold">Agendar Sesión Gratuita →</a>
+        <a href="#casos" class="btn-ghost">Ver Ejemplos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="foot-i">
+    <div class="foot-brand">
+      <span class="logo-t">Lead<em style="color:var(--gold)">Fast</em> AI</span>
+      <p>Soluciones de IA 100% personalizadas para negocios que quieren operar en piloto automático.</p>
+    </div>
+    <div class="foot-col">
+      <h5>Casos de Éxito</h5>
+      <a href="/plumbers.html">Plomería & HVAC</a>
+      <a href="/electricians.html">Electricistas</a>
+      <a href="/catering.html">Catering & Eventos</a>
+      <a href="/hvac.html">HVAC</a>
+    </div>
+    <div class="foot-col">
+      <h5>Español</h5>
+      <a href="/fontaneros.html">Plomeros</a>
+      <a href="/electricistas.html">Electricistas</a>
+      <a href="/es/hvac.html">HVAC</a>
+      <a href="/es/catering.html">Catering</a>
+    </div>
+    <div class="foot-col">
+      <h5>Empresa</h5>
+      <a href="https://calendly.com/leadfastsystem/leadfast-demo-session" target="_blank">Sesión Gratuita</a>
+      <a href="/cdn-cgi/l/email-protection#e390828d978a82848ca38f86828785829097909a9097868ecd808c8e">Contacto</a>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 LeadFast AI. Todos los derechos reservados.</span>
+    <span>leadfastsystem.com/es</span>
+  </div>
+</footer>
+
+<script>
+/* =====================================================
+   LEADFAST AI — DIAGNOSTIC ENGINE v3 (clean build)
+   Flujo: Industria → Problema libre → Contacto → Confirmación
+   
+   CONFIGURACIÓN: cambia WEBHOOK_URL por tu URL de Make
+   ===================================================== */
+
+const WEBHOOK_URL = 'https://hook.eu2.make.com/hyo1axas70vlednx8q9vct30bdrfbnam';
+
+/* —— Estado —— */
+let bizValue = '', probValue = '', nameValue = '', emailValue = '', phoneValue = '', companyValue = '';
+/* —— DOM —— */
+const step1     = document.getElementById('step1');
+const step2     = document.getElementById('step2');
+const step3     = document.getElementById('step3');
+const step4     = document.getElementById('step4');
+const step5     = document.getElementById('step5');
+const bizInput  = document.getElementById('biz-input');
+const probTA    = document.getElementById('prob-textarea');
+const nameInp   = document.getElementById('name-input');
+const emailInp  = document.getElementById('email-input');
+const phoneInp  = document.getElementById('phone-input');
+const companyInp = document.getElementById('company-input');
+const s1Next    = document.getElementById('step1-next');
+const s2Next    = document.getElementById('step2-next');
+const s2Back    = document.getElementById('step2-back');
+const s3Next    = document.getElementById('step3-next');
+const s3Back    = document.getElementById('step3-back');
+const procMsg   = document.getElementById('proc-msg');
+const charNum   = document.getElementById('char-num');
+const pip1      = document.getElementById('pip1');
+const pip2      = document.getElementById('pip2');
+const pip3      = document.getElementById('pip3');
+
+/* —— Navigation —— */
+function goTo(n) {
+  [step1,step2,step3,step4,step5].forEach(function(s){ s.classList.remove('active'); });
+  document.getElementById('step'+n).classList.add('active');
+  pip1.className = 'step-pip' + (n > 1 ? ' done' : ' active');
+  pip2.className = 'step-pip' + (n > 2 ? ' done' : (n === 2 ? ' active' : ''));
+  pip3.className = 'step-pip' + (n > 3 ? ' done' : (n === 3 ? ' active' : ''));
+}
+
+/* —— STEP 1: Industry chips + free text —— */
+var industryChips = document.querySelectorAll('#chip-grid .chip');
+industryChips.forEach(function(c) {
+  c.addEventListener('click', function() {
+    industryChips.forEach(function(x){ x.classList.remove('sel'); });
+    c.classList.add('sel');
+    bizValue = c.getAttribute('data-val');
+    bizInput.value = bizValue;
+    s1Next.disabled = false;
+  });
+});
+
+bizInput.addEventListener('input', function() {
+  var v = bizInput.value.trim();
+  if (v.length > 0) {
+    bizValue = v;
+    s1Next.disabled = false;
+    industryChips.forEach(function(x){ x.classList.remove('sel'); });
+  } else {
+    bizValue = '';
+    s1Next.disabled = true;
+  }
+});
+
+s1Next.addEventListener('click', function(){ goTo(2); });
+
+/* —— STEP 2: Free text + suggestion chips —— */
+var sugChips = document.querySelectorAll('.chip.sug');
+sugChips.forEach(function(c) {
+  c.addEventListener('click', function() {
+    probTA.value = c.getAttribute('data-text');
+    probValue = probTA.value.trim();
+    charNum.textContent = probTA.value.length;
+    s2Next.disabled = probValue.length < 20;
+    probTA.focus();
+  });
+});
+
+probTA.addEventListener('input', function() {
+  probValue = probTA.value.trim();
+  charNum.textContent = probTA.value.length;
+  s2Next.disabled = probValue.length < 20;
+});
+
+s2Back.addEventListener('click', function(){ goTo(1); });
+s2Next.addEventListener('click', function(){ goTo(3); });
+
+/* —— STEP 3: Contact info —— */
+function validateContact() {
+  nameValue    = nameInp.value.trim();
+  companyValue = companyInp.value.trim(); // <--- Nuevo
+  emailValue   = emailInp.value.trim();
+  phoneValue   = phoneInp.value.trim();
+  
+  var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailValue);
+  
+  // Ahora activamos el botón solo si hay empresa también
+  s3Next.disabled = !(nameValue.length > 1 && companyValue.length > 1 && emailOk && phoneValue.length > 5);
+}
+
+// Añade el listener al nuevo input también
+[nameInp, companyInp, emailInp, phoneInp].forEach(function(el){
+  el.addEventListener('input', validateContact);
+});
+
+s3Back.addEventListener('click', function(){ goTo(2); });
+s3Next.addEventListener('click', function(){
+  goTo(4);
+  submitForm();
+});
+
+/* —— Submission —— */
+function submitForm() {
+  var msgs = [
+    'Registrando tu información...',
+    'Preparando diagnóstico...',
+    'Asignando equipo de soluciones...',
+    'Confirmando recepción...'
+  ];
+  var i = 0;
+  var iv = setInterval(function(){
+    i++;
+    if (i < msgs.length) procMsg.textContent = msgs[i];
+    else clearInterval(iv);
+  }, 650);
+
+ var payload = {
+    industry:  bizValue,
+    problem:   probValue,
+    name:      nameValue,
+    business:  companyValue,
+    email:     emailValue,
+    phone:     phoneValue,
+    timestamp: new Date().toISOString(),
+    source:    'leadform_es',
+    language:  'Spanish'
+  };
+
+  fetch(WEBHOOK_URL, {
+    method:  'POST',
+    headers: {'Content-Type':'application/json'},
+    body:    JSON.stringify(payload)
+  }).catch(function(e){ console.warn('Webhook:', e); });
+
+  setTimeout(function(){
+    clearInterval(iv);
+    showConfirm();
+    goTo(5);
+  }, 2600);
+
+  if (typeof gtag === 'function') {
+    gtag('event','form_submitted',{event_category:'diagnostic',business_type:bizValue});
+  }
+}
+
+/* —— Confirmation —— */
+function showConfirm() {
+  var firstName = nameValue.split(' ')[0] || nameValue;
+  var box = document.getElementById('confirm-content');
+  box.innerHTML =
+    '<span class="confirm-icon">🎯</span>' +
+    '<div class="confirm-badge">✓ Solicitud recibida</div>' +
+    '<div class="confirm-title">¡Listo, ' + firstName + '!<br>Tu solución está en proceso.</div>' +
+    '<p class="confirm-sub">Nuestro equipo analizará tu operación y diseñará un flujo de IA personalizado para <strong style="color:#F0C040">' + bizValue + '</strong>.</p>' +
+    '<div class="confirm-timeline">' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>Ahora</strong> — Recibimos tu diagnóstico</div></div>' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>En horas</strong> — Análisis de tu cuello de botella</div></div>' +
+      '<div class="confirm-tl-row"><div class="tl-dot"></div><div class="tl-text"><strong>48 horas</strong> — Tu solución en <em style="color:#F0C040">' + emailValue + '</em></div></div>' +
+    '</div>' +
+    '<button class="confirm-restart" onclick="resetEngine()">↩ Enviar otro problema</button>';
+  setTimeout(function(){
+    var w = document.querySelector('.confirm-wrap');
+    if (w) w.classList.add('show');
+  }, 120);
+}
+
+/* —— Reset —— */
+function resetEngine() {
+  bizValue = probValue = nameValue = emailValue = phoneValue = '';
+  bizInput.value = '';
+  probTA.value = '';
+  nameInp.value = '';
+  emailInp.value = '';
+  phoneInp.value = '';
+  charNum.textContent = '0';
+  document.querySelectorAll('.chip').forEach(function(x){ x.classList.remove('sel'); });
+  s1Next.disabled = true;
+  s2Next.disabled = true;
+  s3Next.disabled = true;
+  goTo(1);
+}
+
+/* —— Nav scroll —— */
+window.addEventListener('scroll', function(){
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 30);
+}, {passive:true});
+
+/* —— Hamburger —— */
+var ham = document.getElementById('ham');
+var mob = document.getElementById('mob');
+ham.addEventListener('click', function(){
+  ham.classList.toggle('open');
+  mob.classList.toggle('open');
+});
+document.querySelectorAll('.mob-menu a').forEach(function(a){
+  a.addEventListener('click', function(){
+    ham.classList.remove('open');
+    mob.classList.remove('open');
+  });
+});
+</script>
+</body>
+</html>
