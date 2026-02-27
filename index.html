@@ -725,9 +725,22 @@ footer{background:var(--black);border-top:1px solid var(--border);padding:60px 2
   </div>
 </footer>
 
+<form id="leadform-post" action="https://portal.leadfastsystem.com/api/leads/form" method="POST" target="leadform-frame" style="display:none">
+  <input type="hidden" name="industry" value="">
+  <input type="hidden" name="problem" value="">
+  <input type="hidden" name="name" value="">
+  <input type="hidden" name="business" value="">
+  <input type="hidden" name="email" value="">
+  <input type="hidden" name="phone" value="">
+  <input type="hidden" name="hp" value="">
+  <input type="hidden" name="timestamp" value="">
+  <input type="hidden" name="source" value="leadform_es">
+  <input type="hidden" name="language" value="Spanish">
+</form>
+<iframe name="leadform-frame" style="display:none" title="Form submission"></iframe>
+
 <script>
 var COOKIE_KEY="leadfast_cookies";function getCookieConsent(){try{return JSON.parse(localStorage.getItem(COOKIE_KEY))}catch(e){return null}}function setCookieConsent(a){localStorage.setItem(COOKIE_KEY,JSON.stringify({accepted:a,timestamp:new Date().toISOString()}))}function showCookieBanner(){var b=document.getElementById("cookie-banner");if(b)b.classList.add("show")}function hideCookieBanner(){var b=document.getElementById("cookie-banner");if(b)b.classList.remove("show")}function acceptCookies(){setCookieConsent(true);hideCookieBanner()}function rejectCookies(){setCookieConsent(false);hideCookieBanner()}document.addEventListener("DOMContentLoaded",function(){var c=getCookieConsent();if(!c){setTimeout(showCookieBanner,1500)}});
-const WEBHOOK_URL = 'https://leadfastsystem.app.n8n.cloud/webhook/61f59e0b-ab31-4c10-b584-0cca2c10c228';
 
 let bizValue = '', probValue = '', nameValue = '', emailValue = '', phoneValue = '', companyValue = '';
 
@@ -839,23 +852,18 @@ function submitForm() {
     else clearInterval(iv);
   }, 650);
 
-  var payload = {
-    industry:  bizValue,
-    problem:   probValue,
-    name:      nameValue,
-    business:  companyValue,
-    email:     emailValue,
-    phone:     phoneValue,
-    timestamp: new Date().toISOString(),
-    source:    'leadform_es',
-    language:  'Spanish'
-  };
-
-  fetch(WEBHOOK_URL, {
-    method:  'POST',
-    headers: {'Content-Type':'application/json'},
-    body:    JSON.stringify(payload)
-  }).catch(function(e){ console.warn('Webhook:', e); });
+  var f = document.getElementById('leadform-post');
+  if (f) {
+    f.querySelector('[name="industry"]').value = bizValue;
+    f.querySelector('[name="problem"]').value = probValue;
+    f.querySelector('[name="name"]').value = nameValue;
+    f.querySelector('[name="business"]').value = companyValue;
+    f.querySelector('[name="email"]').value = emailValue;
+    f.querySelector('[name="phone"]').value = phoneValue;
+    f.querySelector('[name="hp"]').value = '';
+    f.querySelector('[name="timestamp"]').value = new Date().toISOString();
+    f.submit();
+  }
 
   setTimeout(function(){
     clearInterval(iv);

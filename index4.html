@@ -528,15 +528,25 @@ footer{background:#060F1D;border-top:1px solid rgba(255,255,255,.05);padding:52p
   </div>
 </footer>
 
+<form id="leadform-post" action="https://portal.leadfastsystem.com/api/leads/form" method="POST" target="leadform-frame" style="display:none">
+  <input type="hidden" name="industry" value="">
+  <input type="hidden" name="problem" value="">
+  <input type="hidden" name="name" value="">
+  <input type="hidden" name="business" value="">
+  <input type="hidden" name="email" value="">
+  <input type="hidden" name="phone" value="">
+  <input type="hidden" name="hp" value="">
+  <input type="hidden" name="timestamp" value="">
+  <input type="hidden" name="source" value="leadform_es">
+  <input type="hidden" name="language" value="Spanish">
+</form>
+<iframe name="leadform-frame" style="display:none" title="Form submission"></iframe>
+
 <script>
 /* =====================================================
    LEADFAST AI — DIAGNOSTIC ENGINE v3 (clean build)
-   Flujo: Industria → Problema libre → Contacto → Confirmación
-   
-   CONFIGURACIÓN: cambia WEBHOOK_URL por tu URL de Make
+   Envío al portal: POST a /api/leads/form
    ===================================================== */
-
-const WEBHOOK_URL = 'https://hook.eu2.make.com/hyo1axas70vlednx8q9vct30bdrfbnam';
 
 /* —— Estado —— */
 let bizValue = '', probValue = '', nameValue = '', emailValue = '', phoneValue = '', companyValue = '';
@@ -658,23 +668,18 @@ function submitForm() {
     else clearInterval(iv);
   }, 650);
 
- var payload = {
-    industry:  bizValue,
-    problem:   probValue,
-    name:      nameValue,
-    business:  companyValue,
-    email:     emailValue,
-    phone:     phoneValue,
-    timestamp: new Date().toISOString(),
-    source:    'leadform_es',
-    language:  'Spanish'
-  };
-
-  fetch(WEBHOOK_URL, {
-    method:  'POST',
-    headers: {'Content-Type':'application/json'},
-    body:    JSON.stringify(payload)
-  }).catch(function(e){ console.warn('Webhook:', e); });
+  var f = document.getElementById('leadform-post');
+  if (f) {
+    f.querySelector('[name="industry"]').value = bizValue;
+    f.querySelector('[name="problem"]').value = probValue;
+    f.querySelector('[name="name"]').value = nameValue;
+    f.querySelector('[name="business"]').value = companyValue;
+    f.querySelector('[name="email"]').value = emailValue;
+    f.querySelector('[name="phone"]').value = phoneValue;
+    f.querySelector('[name="hp"]').value = '';
+    f.querySelector('[name="timestamp"]').value = new Date().toISOString();
+    f.submit();
+  }
 
   setTimeout(function(){
     clearInterval(iv);
